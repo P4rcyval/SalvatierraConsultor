@@ -1,0 +1,21 @@
+services:
+  salvatierra-db:
+    image: postgres:16-alpine
+    container_name: salvatierra-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: salvatierra
+      POSTGRES_PASSWORD: salvat…2026
+      POSTGRES_DB: salvatierra_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - salvatierra-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U salvatierra -d salvatierra_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  salvatierra-db-data:
