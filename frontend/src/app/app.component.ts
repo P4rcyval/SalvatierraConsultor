@@ -21,8 +21,7 @@ import { ContactFormComponent } from './components/contact-form/contact-form.com
 export class AppComponent {
   title = 'frontend';
 
-  // TODO: reemplazar por el número real del Lcdo. Salvatierra (formato internacional sin + ni espacios)
-  whatsappNumero = '584140000000';
+  whatsappNumero = '584123949327';
   whatsappMensaje = 'Hola Lcdo. Salvatierra, le escribo desde su sitio web para solicitar asesoría.';
 
   get whatsappLink(): string {
