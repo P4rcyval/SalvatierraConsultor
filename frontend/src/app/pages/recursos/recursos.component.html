@@ -1,9 +1,11 @@
 <div class="bg-slate-50 min-h-screen py-16">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-    
+
     <!-- Header -->
     <div class="text-center mb-16">
-      <h1 class="text-4xl font-serif font-bold text-slate-900 mb-4">Centro de Información Tributaria y Legal 2026</h1>
+      <h2 class="text-xs font-bold uppercase tracking-[0.3em] text-gold-600 mb-3">Recursos</h2>
+      <h1 class="text-4xl font-serif font-bold text-navy-900 mb-4">Centro de Información Tributaria y Legal 2026</h1>
+      <span class="gold-rule mx-auto mb-6"></span>
       <p class="text-slate-600 max-w-2xl mx-auto">
         Acceda a la normativa actualizada y los requisitos esenciales para la gestión administrativa y técnica en el territorio nacional.
       </p>
@@ -12,42 +14,47 @@
     <!-- Tabs Container -->
     <div class="bg-white shadow-xl rounded-xl overflow-hidden border border-slate-200">
       <!-- Tab Navigation -->
-      <div class="flex border-b border-slate-200 bg-slate-100">
+      <div class="flex border-b border-slate-200 bg-navy-950">
         <button 
           (click)="setActiveTab('seniat')"
-          [ngClass]="activeTab === 'seniat' ? 'bg-white text-slate-900 border-t-2 border-t-slate-900 font-bold' : 'text-slate-500 hover:text-slate-700'"
-          class="flex-1 py-4 px-6 text-sm uppercase tracking-widest transition-all">
+          [ngClass]="activeTab === 'seniat' ? 'bg-white text-navy-900 border-t-2 border-t-gold-400 font-bold' : 'text-slate-300 hover:text-gold-300 border-t-2 border-t-transparent'"
+          class="flex-1 py-4 px-4 md:px-6 text-xs md:text-sm uppercase tracking-widest transition-all">
           Cartelera SENIAT
         </button>
         <button 
           (click)="setActiveTab('saren')"
-          [ngClass]="activeTab === 'saren' ? 'bg-white text-slate-900 border-t-2 border-t-slate-900 font-bold' : 'text-slate-500 hover:text-slate-700'"
-          class="flex-1 py-4 px-6 text-sm uppercase tracking-widest transition-all">
+          [ngClass]="activeTab === 'saren' ? 'bg-white text-navy-900 border-t-2 border-t-gold-400 font-bold' : 'text-slate-300 hover:text-gold-300 border-t-2 border-t-transparent'"
+          class="flex-1 py-4 px-4 md:px-6 text-xs md:text-sm uppercase tracking-widest transition-all">
           Requisitos SAREN
         </button>
         <button 
           (click)="setActiveTab('ivs')"
-          [ngClass]="activeTab === 'ivs' ? 'bg-white text-slate-900 border-t-2 border-t-slate-900 font-bold' : 'text-slate-500 hover:text-slate-700'"
-          class="flex-1 py-4 px-6 text-sm uppercase tracking-widest transition-all">
+          [ngClass]="activeTab === 'ivs' ? 'bg-white text-navy-900 border-t-2 border-t-gold-400 font-bold' : 'text-slate-300 hover:text-gold-300 border-t-2 border-t-transparent'"
+          class="flex-1 py-4 px-4 md:px-6 text-xs md:text-sm uppercase tracking-widest transition-all">
           Normas IVS
         </button>
       </div>
 
       <!-- Tab Content -->
       <div class="p-8 md:p-12">
-        
+
         <!-- Tab 1: SENIAT -->
         <div *ngIf="activeTab === 'seniat'" class="animate-fadeIn">
-          <h2 class="text-2xl font-serif font-bold text-slate-900 mb-6 flex items-center">
-            <span class="mr-3">📋</span> Cartelera Fiscal Actualizada
+          <h2 class="text-2xl font-serif font-bold text-navy-900 mb-6 flex items-center">
+            <span class="mr-3 w-10 h-10 rounded-sm bg-navy-900 text-gold-300 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
+              </svg>
+            </span>
+            Cartelera Fiscal Actualizada
           </h2>
           <div class="space-y-6">
-            <div class="p-4 bg-slate-50 border-l-4 border-slate-900 rounded">
-              <h3 class="font-bold text-slate-800">Calendario de Contribuyentes Especiales</h3>
-              <p class="text-slate-600 text-sm mt-1">Consulte las fechas de declaración y pago del IVA, ISLR y Retenciones según el último dígito del RIF.</p>
+            <div class="p-5 bg-navy-50/50 border-l-4 border-gold-400 rounded-sm">
+              <h3 class="font-bold text-navy-900">Calendario de Contribuyentes Especiales</h3>
+              <p class="text-slate-600 text-sm mt-1">Consulte las fechas de declaración y pago del IVA, ISLR y Retenciones según el último dígulo del RIF.</p>
             </div>
-            <div class="p-4 bg-slate-50 border-l-4 border-slate-900 rounded">
-              <h3 class="font-bold text-slate-800">Unidad Tributaria Vigente</h3>
+            <div class="p-5 bg-navy-50/50 border-l-4 border-gold-400 rounded-sm">
+              <h3 class="font-bold text-navy-900">Unidad Tributaria Vigente</h3>
               <p class="text-slate-600 text-sm mt-1">Valor actualizado aplicable a multas, trámites y exoneraciones fiscales.</p>
             </div>
           </div>
@@ -55,26 +62,31 @@
 
         <!-- Tab 2: SAREN -->
         <div *ngIf="activeTab === 'saren'" class="animate-fadeIn">
-          <h2 class="text-2xl font-serif font-bold text-slate-900 mb-6 flex items-center">
-            <span class="mr-3">🏛️</span> Requisitos de Registro Mercantil
+          <h2 class="text-2xl font-serif font-bold text-navy-900 mb-6 flex items-center">
+            <span class="mr-3 w-10 h-10 rounded-sm bg-navy-900 text-gold-300 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+              </svg>
+            </span>
+            Requisitos de Registro Mercantil
           </h2>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="p-6 border border-slate-100 rounded-lg">
-              <h3 class="font-bold text-slate-900 mb-3 uppercase text-xs tracking-widest">Constitución de Pyme</h3>
-              <ul class="text-sm text-slate-600 space-y-2 list-disc list-inside">
-                <li>Reserva de nombre</li>
-                <li>Acta constitutiva visada</li>
-                <li>Cédulas de accionistas</li>
-                <li>Inventario de apertura</li>
+            <div class="p-6 border border-slate-200 rounded-lg hover:border-gold-300 transition-colors">
+              <h3 class="font-bold text-navy-900 mb-3 uppercase text-xs tracking-widest">Constitución de Pyme</h3>
+              <ul class="text-sm text-slate-600 space-y-2">
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Reserva de nombre</li>
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Acta constitutiva visada</li>
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Cédulas de accionistas</li>
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Inventario de apertura</li>
               </ul>
             </div>
-            <div class="p-6 border border-slate-100 rounded-lg">
-              <h3 class="font-bold text-slate-900 mb-3 uppercase text-xs tracking-widest">Aumento de Capital</h3>
-              <ul class="text-sm text-slate-600 space-y-2 list-disc list-inside">
-                <li>Balance de situación</li>
-                <li>Informe de auditoría</li>
-                <li>Acta de asamblea</li>
-                <li>Depósito bancario</li>
+            <div class="p-6 border border-slate-200 rounded-lg hover:border-gold-300 transition-colors">
+              <h3 class="font-bold text-navy-900 mb-3 uppercase text-xs tracking-widest">Aumento de Capital</h3>
+              <ul class="text-sm text-slate-600 space-y-2">
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Balance de situación</li>
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Informe de auditoría</li>
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Acta de asamblea</li>
+                <li class="flex items-start gap-2"><span class="text-gold-500 mt-0.5">✓</span> Depósito bancario</li>
               </ul>
             </div>
           </div>
@@ -82,19 +94,25 @@
 
         <!-- Tab 3: IVS -->
         <div *ngIf="activeTab === 'ivs'" class="animate-fadeIn">
-          <h2 class="text-2xl font-serif font-bold text-slate-900 mb-6 flex items-center">
-            <span class="mr-3">📐</span> Estándares Internacionales de Valuación
+          <h2 class="text-2xl font-serif font-bold text-navy-900 mb-6 flex items-center">
+            <span class="mr-3 w-10 h-10 rounded-sm bg-navy-900 text-gold-300 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 107.5 7.5h-7.5V6z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0013.5 3v7.5z" />
+              </svg>
+            </span>
+            Estándares Internacionales de Valuación
           </h2>
-          <div class="bg-slate-900 text-white p-8 rounded-lg shadow-inner">
-            <p class="italic font-light mb-6">"El cumplimiento de las Normas IVS garantiza la transparencia y consistencia en los informes de valoración de activos a nivel global."</p>
+          <div class="bg-navy-950 text-white p-8 rounded-lg shadow-inner border border-navy-800">
+            <p class="italic font-light mb-6 text-slate-200 border-l-2 border-gold-400 pl-4">"El cumplimiento de las Normas IVS garantiza la transparencia y consistencia en los informes de valoración de activos a nivel global."</p>
             <div class="space-y-4">
               <div class="flex items-start">
-                <span class="text-slate-400 mr-3 mt-1">✓</span>
-                <p class="text-sm"><span class="font-bold">IVS 104 Bases de Valor:</span> Definición de valor de mercado, valor de inversión y valor de liquidación.</p>
+                <span class="text-gold-400 mr-3 mt-1 font-bold">✓</span>
+                <p class="text-sm text-slate-200"><span class="font-bold text-white">IVS 104 Bases de Valor:</span> Definición de valor de mercado, valor de inversión y valor de liquidación.</p>
               </div>
               <div class="flex items-start">
-                <span class="text-slate-400 mr-3 mt-1">✓</span>
-                <p class="text-sm"><span class="font-bold">IVS 105 Enfoques de Valuación:</span> Aplicación de los métodos de comparación de mercado, ingresos y costos.</p>
+                <span class="text-gold-400 mr-3 mt-1 font-bold">✓</span>
+                <p class="text-sm text-slate-200"><span class="font-bold text-white">IVS 105 Enfoques de Valuación:</span> Aplicación de los métodos de comparación de mercado, ingresos y costos.</p>
               </div>
             </div>
           </div>
